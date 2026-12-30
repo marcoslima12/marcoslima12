@@ -1,4 +1,4 @@
-## Hi, I'm Marcos, but you can call me Marcante 🧭
+## Hi, I'm Marcos, but you can call me Marcante
 
 Full stack software engineer working on product and applied AI. I have 4 years of experience with web products, the last 2 at acaso, a talent intelligence startup. Based in Recife, Brazil.
 
