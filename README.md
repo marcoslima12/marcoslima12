@@ -24,4 +24,4 @@ My work at acaso is in private repositories. Here you'll find study projects and
 
 ### Let's talk
 
-[LinkedIn](https://www.linkedin.com/in/marcos-antonio-vital-lima/)
+[Portfolio](https://marcos-marcante.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/marcos-antonio-vital-lima/)
